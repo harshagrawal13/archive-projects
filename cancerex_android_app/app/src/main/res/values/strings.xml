@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">CancerX</string>
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <string name="action_settings">Settings</string>
+    <string name="instructions">Please place the strip upright on a gentle surface and avoid blurred or hazy images</string>
+
+    <string name="facebook_application_id" translatable="false">2269351976476376</string>
+    <!-- Facebook Application ID, prefixed by 'fb'. Enables Chrome Custom tabs. -->
+    <string name="facebook_login_protocol_scheme" translatable="false">fb2269351976476376</string>
+    <string name="login_info">We have taken an initiative to fight against Pancreatic Cancer, Sign in and be a part of this community! </string>
+</resources>

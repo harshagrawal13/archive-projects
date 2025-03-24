@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "559788112598",
+    "firebase_url": "https://cancerx-5c396.firebaseio.com",
+    "project_id": "cancerx-5c396",
+    "storage_bucket": "cancerx-5c396.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:559788112598:android:8262a9a80954c25b",
+        "android_client_info": {
+          "package_name": "com.example.intel.cancerx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "559788112598-9h4puh95386ntad12jiq97s2fjvl326b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdTcRC2Ir5hXQZqGg_AqdShEqSy6frHc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "559788112598-9h4puh95386ntad12jiq97s2fjvl326b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

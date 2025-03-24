@@ -1,0 +1,2 @@
+//for inception model
+python -m scripts.retrain --bottleneck_dir=C:/Users/intel/Downloads/code/datasets/skin_cancer_dataset/bottlenecks/Inception_V3 --model_dir=tf_files/models/ --architecture=Inception_V3 --output_graph=C:/Users/intel/Downloads/code/datasets/skin_cancer_dataset/retrained_inception1.pb --output_labels=C:/Users/intel/Downloads/code/datasets/skin_cancer_dataset/retrained_labels.txt --image_dir=C:/Users/intel/Downloads/code/datasets/skin_cancer_dataset/train

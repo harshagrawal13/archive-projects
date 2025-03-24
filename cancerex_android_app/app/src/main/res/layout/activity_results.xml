@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingTop="16dp"
+    tools:context="com.example.intel.cancerx.results_activity">
+
+    <ImageView
+        android:id="@+id/setImageView"
+        android:layout_width="250dp"
+        android:layout_marginTop="10dp"
+        android:layout_height="250dp"
+        android:layout_gravity="center"/>
+
+
+    <android.support.v7.widget.CardView
+        android:id="@+id/bankcardId"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:layout_marginTop="16dp"
+        android:foreground="?android:attr/selectableItemBackground">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Results"
+                android:fontFamily="sans-serif-condensed-medium"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/setResultsView"
+                android:fontFamily="sans-serif-condensed-light"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:padding="16dp" />
+        </LinearLayout>
+    </android.support.v7.widget.CardView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:layout_width="wrap_content"
+            android:id="@+id/saveBtn"
+            android:layout_height="wrap_content"
+            android:textColor="@color/backgroundcolor"
+            android:text="Save Results"
+            android:layout_marginLeft="80dp"
+            android:padding="10dp"
+            android:background="@color/black_overlay"/>
+
+        <Button
+            android:layout_width="wrap_content"
+            android:id="@+id/viewSavedBtn"
+            android:layout_height="wrap_content"
+            android:textColor="@color/backgroundcolor"
+            android:text="View Saved"
+            android:layout_marginLeft="20dp"
+            android:padding="10dp"
+            android:background="@color/black_overlay"/>
+
+    </LinearLayout>
+
+
+</LinearLayout>
