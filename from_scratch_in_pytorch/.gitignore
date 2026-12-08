@@ -1,0 +1,6 @@
+.ipynb_checkpoints
+saved_models/
+__pycache__/
+.vscode/
+troubleshoot.ipynb
+.DS_Store
